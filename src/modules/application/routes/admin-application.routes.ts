@@ -2,7 +2,7 @@ import { Router } from "express";
 
 import { adminApplicationController } from "../controllers/admin-application.controller.js";
 import { verifyJWT } from "../../../middleware/verifyJWT.middleware.js";
-import { authorizeRole } from "../../../middlewares/role.middleware.js";
+import { authorizeRole } from "../../../middleware/role.middleware.js";
 
 const router: Router = Router();
 
