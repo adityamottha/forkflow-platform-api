@@ -34,3 +34,10 @@ app.use("/api/v1/profile/addresses", addressRoutes);
 import errorMiddleware from "./middleware/error.middleware.js";
 app.use(errorMiddleware);
 export default app;
+
+// APPLICATION ROUTES =======================================
+import applicationRoutes from "./modules/application/routes/application.routes.js";
+import adminApplicationRoutes from "./modules/application/routes/admin-application.routes.js";
+
+app.use("/api/v1/restaurant-applications", applicationRoutes);
+app.use("/api/v1/admin/restaurant-applications", adminApplicationRoutes);
