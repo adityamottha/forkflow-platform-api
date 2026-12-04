@@ -1,8 +1,9 @@
 import { Types } from "mongoose";
-
+import mongoose from "mongoose";
 import { applicationRepository } from "../application.repository.js";
 import { APPLICATION_STATUS } from "../application.Constants.js";
-
+import { ApiError } from "../../../utils/apiError.js";
+import { RestaurantApplication } from "../application.model.js";
 import type { ApplicationStatus } from "../application.types.js";
 
 export class AdminApplicationService {

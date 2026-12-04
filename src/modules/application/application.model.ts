@@ -1,16 +1,15 @@
-import { model, models, type Model } from "mongoose";
+import mongoose, { type Model } from "mongoose";
 
 import type { IRestaurantApplication } from "./application.types.js";
-
 import { restaurantApplicationSchema } from "./application.schema.js";
 
 export const RestaurantApplication =
-  (models.RestaurantApplication as Model<IRestaurantApplication> | undefined) ||
-  model<IRestaurantApplication>(
+  (mongoose.models.RestaurantApplication as
+    Model<IRestaurantApplication> | undefined) ??
+  mongoose.model<IRestaurantApplication>(
     "RestaurantApplication",
     restaurantApplicationSchema,
   );
-
 // Applicant submits
 // const app = await RestaurantApplication.create({
 //   user: req.user._id,
